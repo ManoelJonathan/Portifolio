@@ -1,5 +1,6 @@
 import Etec_Image from "@/assets/Etec_Image.jpg";
 import Fatec_Image from "@/assets/Fatec.jpg";
+import Bystend from "@/assets/Bystend.png";
 import type { Journey } from "@/types/index";
 
 export const JourneyData: Journey[] = [
@@ -44,6 +45,27 @@ export const JourneyData: Journey[] = [
       "Avançando em bancos de dados relacionais SQL e introdução a não relacional",
       "Engenharia de Software",
       "Projeto Integrador: continuação do projeto de conclusão da Etec",
+    ],
+  },
+  {
+    id: "bystend",
+    title: "Estágio em TI",
+    description: `Estágio em TI na Bystend, onde adquiri experiência prática em desenvolvimento de software.
+     Participei de processos de testes, atuando como QA e auxiliando na elaboração de casos de teste e documentação.
+      Também liderei um desafio de ETL de uma base de dados para CRM, desenvolvendo habilidades em análise de dados com ferramentas como Excel e IA.
+       Além disso, contribuí para a criação de documentações técnicas, como MER, DER, dicionário de dados, diagramas UML e documentos de requisitos.`,
+    dateStart: 2026,
+    dateEnd: 2026,
+    periodLabel: "2026",
+    period: "2026",
+    institution: "Bystend",
+    image: Bystend,
+    activity: [
+      "Elaborar casos de teste e documentação para processos de QA",
+      "Desenvolver habilidades em análise de dados com ferramentas como Excel e IA",
+      "Criar documentações técnicas",
+      "Liderar um desafio de ETL de uma base de dados para CRM",
+      "Participar de reuniões de planejamento e acompanhamento de projetos",
     ],
   },
 ];
