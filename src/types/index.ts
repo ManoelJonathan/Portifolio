@@ -42,7 +42,9 @@ export interface Journey{
     id: string;
     title: string;
     description: string;
-    datefinal: string;
+    dateStart: number;
+    dateEnd: number;
+    periodLabel: string;
     period: string;
     institution: string;
     image: string;

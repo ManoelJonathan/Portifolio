@@ -8,19 +8,20 @@ import {
 } from "@/components/ui/shadcn/dialog";
 import { BadgeCheck, BookOpen, Calendar, GraduationCap } from "lucide-react";
 import type { Journey } from "@/types";
+import type { ReactNode } from "react";
 
 interface JourneyCardProps {
   data: Journey;
+  children: ReactNode;
 }
 
-export function JourneyCard({ data }: JourneyCardProps) {
+export function JourneyCard({ data, children }: JourneyCardProps) {
   return (
     <Dialog>
       <DialogTrigger asChild>
-        <div className="absolute -left-[5px] top-1/2 -translate-y-1/2 flex items-center justify-center w-3 h-3 cursor-pointer group">
-          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75"></span>
-          <span className="relative inline-flex rounded-full h-3 w-3 bg-primary group-hover:scale-125 transition-transform duration-300 shadow-[0_0_10px_rgba(var(--primary),0.5)]"></span>
-        </div>
+        <button type="button" className="group w-full cursor-pointer text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded-2xl">
+          {children}
+        </button>
       </DialogTrigger>
       <DialogContent className="sm:max-w-lg border-primary/20 bg-background/95 backdrop-blur-sm">
         <DialogHeader className="items-center sm:text-center space-y-4">
