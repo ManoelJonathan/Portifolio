@@ -25,15 +25,14 @@ export default function Start() {
             Portifolio
           </p>
           <h1 className="text-5xl md:text-8xl font-['Playfair_Display'] text-primary leading-tight">
-            Manoel <span className="italic text-muted-foreground">Silva</span>
+            Manoel <span className="italic text-muted-foreground">Lima</span>
           </h1>
         </div>
       </LampContainer>
 
       <div className="text-center px-4 -mt-15 md:-mt-20">
         <span className="text-muted-foreground block max-w-2xl">
-          Analista e Desenvolvedor de Software / Full Stack / React / Angular /
-          SQL / Java / Python
+          Desenvolvedor Full Stack / React / Angular / SQL / Java / Python / Flutter / Tester
         </span>
       </div>
 

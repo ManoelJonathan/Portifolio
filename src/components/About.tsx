@@ -23,14 +23,14 @@ export default function About() {
       <div className="flex flex-col xl:flex-row max-w-7xl text-center xl:text-left px-4 gap-12 items-center">
         <div className="flex flex-col gap-10 items-center">
           <p className="text-lg text-muted-foreground font-space leading-relaxed flex-1 max-w-2xl text-justify">
-            Olá! Sou um desenvolvedor foco em desenvolvimento full stack,
-            algumas das linguagens que mais trabalho são JavaScript e o
-            TypeScript, além da utlização da biblioteca React para o frontend.
-            No backend, tenho experiência com Java com Spring Boot, com
-            arquitetura MVC e padrões RESTful. Meus conhecimentos também abragem
-            bancos de dados relacionais como MySQL e PostgresSQL, além disto
-            venho desenvolvendo noções em bancos de dados não relacionais como
-            MongoDB.
+            Sou formado em Análise e Desenvolvimento de Sistemas pela Fatec Ipiranga e técnico em
+            Desenvolvimento de Sistemas pela Etec Heliópolis. Ao longo da minha formação, tive a 
+            oportunidade de participar de projetos que contribuíram para meu crescimento pessoal e
+            profissional. Atuei como estagiário na Bystend, onde ampliei meus conhecimentos e 
+            adquiri experiência prática em um ambiente de tecnologia. Busco evoluir continuamente por 
+            meio de novos estudos, experiências e desafios, com o objetivo de construir uma carreira
+            sólida como desenvolvedor de software, sempre valorizando o aprendizado, a colaboração e
+            a busca por novas soluções.
           </p>
 
           <a

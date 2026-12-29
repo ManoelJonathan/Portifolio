@@ -23,7 +23,7 @@ export function JourneyCard({ data, children }: JourneyCardProps) {
           {children}
         </button>
       </DialogTrigger>
-      <DialogContent className="sm:max-w-lg border-primary/20 bg-background/95 backdrop-blur-sm">
+      <DialogContent className="journey-summary-scroll max-h-[85svh] overflow-y-auto border-primary/20 bg-background/95 backdrop-blur-sm sm:max-w-lg">
         <DialogHeader className="items-center sm:text-center space-y-4">
           <div className="flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold tracking-wider uppercase">
             <Calendar className="w-3 h-3" />
@@ -38,10 +38,10 @@ export function JourneyCard({ data, children }: JourneyCardProps) {
               className="w-full h-40 object-cover transition-transform duration-500 group-hover:scale-105"
             />
             <div className="absolute bottom-3 left-3 right-3 z-20 text-white">
-               <p className="font-medium text-sm flex items-center gap-2">
+              <p className="font-medium text-sm flex items-center gap-2">
                 <GraduationCap className="w-4 h-4" />
                 {data.title}
-               </p>
+              </p>
             </div>
           </div>
 
@@ -57,7 +57,7 @@ export function JourneyCard({ data, children }: JourneyCardProps) {
               <BookOpen className="w-4 h-4 text-primary" />
               Resumo
             </h4>
-            <p className="text-xs text-muted-foreground leading-relaxed text-justify">
+            <p className="text-xs leading-relaxed text-muted-foreground text-justify">
               {data.description}
             </p>
           </div>

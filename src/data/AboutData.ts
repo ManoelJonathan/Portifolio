@@ -9,7 +9,7 @@ import {
 } from "react-icons/si";
 import { FaAngular, FaJava } from "react-icons/fa";
 import { BiLogoSpringBoot, BiLogoGithub } from "react-icons/bi";
-import { TbApi, TbBrandMysql } from "react-icons/tb";
+import { TbApi} from "react-icons/tb";
 import { BsDiagram2Fill } from "react-icons/bs";
 import { SlCalender } from "react-icons/sl";
 
@@ -35,7 +35,6 @@ export const skillsData: skills[] = [
   {
     field: "Database",
     content: [
-      { name: "MySQL", icon: TbBrandMysql },
       { name: "PostgreSQL", icon: SiPostgresql },
     ],
   },
