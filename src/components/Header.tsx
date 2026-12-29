@@ -12,7 +12,7 @@ export default function Header() {
       <div className="container mx-auto h-full flex items-center justify-between px-4">
         <div className="flex items-center gap-4">
           <h1 className="text-2xl font-bold text-primary">
-            <Link to="/#start">MS</Link>
+            <Link to="/#start">ML</Link>
           </h1>
 
           <Button className="theme-toggle bg-primary" size="icon" onClick={() => setTheme(theme === "dark" ? "light" : "dark")}>
